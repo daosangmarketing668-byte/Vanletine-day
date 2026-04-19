@@ -3,43 +3,109 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Valentine - Lời yêu</title>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+  <title>Lumi Eyewear - Kính thời trang cao cấp</title>
+  <meta name="description" content="Lumi Eyewear - Landing page kính thời trang hiện đại, tối ưu desktop và mobile, dễ chỉnh sửa và dễ đưa lên WordPress." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="Valentine.css">
 </head>
 <body>
-  <div class="background" aria-hidden="true"></div>
-  <main class="container" role="main">
-    <header class="header">
-      <h1 class="title">Một lời nhỏ trong ngày Valentine</h1>
-      <p class="subtitle">Gửi đến người anh thương — mở quà để nhận lời chúc và trái tim anh.</p>
-    </header>
+  <div class="bg-glow" aria-hidden="true"></div>
 
-    <section class="center">
-      <button class="gift-box" id="openGift" aria-haspopup="dialog">🎁 Mở quà</button>
+  <main class="lumi-page" role="main">
+    <header class="hero section">
+      <nav class="nav" aria-label="Điều hướng chính">
+        <div class="logo" contenteditable="true">LUMI</div>
+        <a class="btn btn-outline" href="#contact">Đặt lịch thử kính</a>
+      </nav>
 
-      <div class="decor-heart" aria-hidden="true">
-        <!-- simple heart SVG -->
-        <svg viewBox="0 0 32 29.6" class="heart-svg" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-          <path d="M23.6 0c-2.9 0-5 1.9-6.6 3.9C15.4 1.9 13.3 0 10.4 0 4.7 0 0 4.7 0 10.4c0 7.6 10.6 13.8 16 19.2 5.4-5.4 16-11.6 16-19.2C32 4.7 27.3 0 21.6 0z"/>
-        </svg>
-      </div>
-    </section>
-  </main>
+      <div class="hero-grid">
+        <div class="hero-content">
+          <span class="badge" contenteditable="true">BỘ SƯU TẬP MỚI 2026</span>
+          <h1 contenteditable="true">Kính thời trang Lumi<br>tôn cá tính riêng của bạn</h1>
+          <p class="lead" contenteditable="true">
+            Thiết kế tinh gọn, nhẹ, chống tia UV và phù hợp cho cả đi làm lẫn dạo phố.
+            Một landing page hiện đại, responsive và có thể chỉnh sửa nhanh theo chiến dịch.
+          </p>
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#products">Xem mẫu nổi bật</a>
+            <a class="btn btn-ghost" href="#contact">Nhận tư vấn miễn phí</a>
+          </div>
+        </div>
 
-  <!-- Modal / Overlay -->
-  <div class="modal-overlay hidden" id="modalOverlay" aria-hidden="true">
-    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
-      <button class="close-btn" id="modalClose" aria-label="Đóng">×</button>
-      <div class="modal-content">
-        <h2 id="modalTitle">Valentine</h2>
-        <div class="message" id="valentineMessage">
-          <p id="messageText">Valentine này, anh chỉ mong em luôn vui vẻ và cảm nhận được rằng có một người thật lòng nghĩ về em. Anh biết mỗi ngày em đi làm rất mệt, có những lúc áp lực mà anh vẫn chưa thể ở bên san sẻ hay giúp em được nhiều. Điều đó khiến anh tự nhắc bản thân phải cố gắng hơn nữa. Anh muốn học nhiều hơn, trưởng thành hơn, để sau này có một tương lai đủ vững vàng, đủ bình yên cho cả hai. Anh không hứa những điều quá lớn lao, chỉ xin em cho anh 10 năm để nỗ lực, để chứng minh bằng hành động, và anh nhất định sẽ cưới em về làm vợ anh.</p>
-          <p class="signature">— Pet Iu</p>
+        <div class="hero-visual" aria-hidden="true">
+          <div class="glass-card card-1">
+            <h3 contenteditable="true">Lumi Air</h3>
+            <p contenteditable="true">Siêu nhẹ 13g</p>
+          </div>
+          <div class="glass-card card-2">
+            <h3 contenteditable="true">Lumi Bold</h3>
+            <p contenteditable="true">Phong cách nổi bật</p>
+          </div>
+          <div class="glass-card card-3">
+            <h3 contenteditable="true">Lumi Pure</h3>
+            <p contenteditable="true">Thanh lịch tối giản</p>
+          </div>
         </div>
       </div>
-    </div>
-  </div>
+    </header>
+
+    <section id="products" class="section products">
+      <div class="section-head">
+        <h2 contenteditable="true">Mẫu kính bán chạy</h2>
+        <p contenteditable="true">Bố cục 3 cột trên desktop và 1 cột trên mobile, dễ thay ảnh và giá.</p>
+      </div>
+
+      <div class="product-grid">
+        <article class="product-card">
+          <div class="thumb thumb-a">L1</div>
+          <h3 contenteditable="true">Lumi Air Round</h3>
+          <p contenteditable="true">Gọng tròn titanium, nhẹ và bền.</p>
+          <strong contenteditable="true">1.290.000đ</strong>
+        </article>
+
+        <article class="product-card">
+          <div class="thumb thumb-b">L2</div>
+          <h3 contenteditable="true">Lumi Bold Square</h3>
+          <p contenteditable="true">Thiết kế vuông hiện đại, hợp khuôn mặt dài.</p>
+          <strong contenteditable="true">1.490.000đ</strong>
+        </article>
+
+        <article class="product-card">
+          <div class="thumb thumb-c">L3</div>
+          <h3 contenteditable="true">Lumi Pure Cat-eye</h3>
+          <p contenteditable="true">Nữ tính, nổi bật và chống chói tốt.</p>
+          <strong contenteditable="true">1.390.000đ</strong>
+        </article>
+      </div>
+    </section>
+
+    <section class="section highlights">
+      <div class="pill" contenteditable="true">Bảo hành 12 tháng</div>
+      <div class="pill" contenteditable="true">Đo mắt miễn phí tại cửa hàng</div>
+      <div class="pill" contenteditable="true">Đổi trả trong 7 ngày</div>
+      <div class="pill" contenteditable="true">Hỗ trợ đặt hàng online toàn quốc</div>
+    </section>
+
+    <section id="contact" class="section cta-box">
+      <h2 contenteditable="true">Đăng ký nhận ưu đãi 20% cho đơn đầu tiên</h2>
+      <p contenteditable="true">Bạn có thể thay form này bằng Contact Form 7 trên WordPress nếu cần.</p>
+
+      <form class="contact-form" id="contactForm">
+        <label>
+          <span>Họ và tên</span>
+          <input type="text" placeholder="Nguyễn Văn A" required>
+        </label>
+        <label>
+          <span>Số điện thoại</span>
+          <input type="tel" placeholder="09xx xxx xxx" required>
+        </label>
+        <button class="btn btn-primary" type="submit">Gửi thông tin</button>
+      </form>
+      <p class="small-note" id="formMessage" aria-live="polite"></p>
+    </section>
+  </main>
 
   <script src="Valentine.js"></script>
 </body>
